@@ -1,0 +1,644 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+
+}
+
+
+#header{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#020617;
+height: 10%;
+width: auto;
+}
+
+.logo-name{
+    margin-left: 130px;
+    background: linear-gradient(90deg, aqua, #0033cc);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+
+}
+
+.navigation-menu a{
+text-decoration:none;
+color:white;
+padding:8px 18px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.navigation-menu a:hover{
+background:aqua;
+color:black;
+box-shadow:0 0 10px aqua;
+}
+
+.navigation-menu{
+    margin-right: 130px;
+}
+
+/* page 1 */
+#page1{
+    height: 90%;
+    width: 100%;
+}
+
+#about{
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+}
+
+.about-content{
+    text-align:left;
+    padding:120px 20px;
+    width: 50%;
+    height: 100%;
+    margin-left: 130px;
+    margin-top: 50px;
+    animation: slideInLR 1.5s ease forwards;
+
+}
+
+.about-content h1{
+    background: linear-gradient(90deg, aqua, #0033cc);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;;
+    font-size: 60px;
+}
+
+.about-image{
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    width: 50%;
+    align-items: center;
+    margin-right: 130px;
+    margin-top: -80px;
+}
+
+.about-image img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    margin-top: 130px;
+    border: aqua 5px solid;
+    box-shadow:
+    0 0 10px aqua,
+    0 0 20px aqua,
+    0 0 40px rgba(0,255,255,0.7);
+    animation: slideInRL 1.5s ease forwards;
+}
+
+/* page 1 end */
+
+/* ------------------------------------------------------------------------------ */
+
+/* page 2  */
+
+#page2{
+    width: 100%;
+    height: 100%;
+}
+
+.timeline{
+text-align:center;
+padding:80px 20px;
+margin-left: 130px;
+margin-right: 130px;
+}
+
+.timeline h1{
+margin-bottom:40px;
+color:aqua;
+}
+
+/* cards container */
+
+.container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+/* card design */
+
+.card{
+width:220px;
+height:200px;
+background:#111827;
+border-radius:12px;
+padding:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+transition:0.4s;
+position:relative;
+overflow:hidden;
+/* animation: slideInRL 1.5s ease forwards; */
+
+}
+
+/* gradient hover */
+
+.card::before{
+content:"";
+position:absolute;
+top:-100%;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(180deg,aqua,#2563eb);
+transition:0.5s;
+}
+
+.card:hover::before{
+top:0;
+}
+
+.card h2,
+.card p,
+.card span{
+position:relative;
+z-index:1;
+}
+
+.card span{
+display:block;
+margin-top:10px;
+color:aqua;
+font-weight:bold;
+}
+
+/* hover lift */
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* page 2 end */
+
+/* ------------------------------------------------------------------------- */
+
+/* page 3 */
+
+#page3{
+    height: 100%;
+    width: 100%;
+}
+
+/* page 3 end */
+
+/* ---------------------------------------------------------------------------- */
+
+/* page 4  */
+
+#page4 {
+    margin-left: 130px;
+    margin-right: 130px;
+}
+
+#skills h1{
+     background: linear-gradient(90deg, aqua, #0033cc);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;;
+}
+
+
+/* page 4  end */
+/* ------------------------------------------------------------ */
+
+/* page 5 */
+
+#page5{
+    height: 100%;
+    width: 100%;
+}
+
+.certificates{
+    width:100%;
+    padding:80px 0;
+    background:#0f172a;
+    text-align:center;
+}
+
+.certificates h2{
+    color:#38bdf8;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* slider area */
+
+.slider{
+    width:90%;
+    margin:auto;
+    overflow:hidden;
+}
+
+/* slide track */
+
+.slide-track{
+    display:flex;
+    width:calc(400px * 8);
+    animation:scroll 25s linear infinite;
+}
+
+/* certificate card */
+
+.cards{
+    width:380px;
+    margin:20px;
+    background:#111827;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.cards img{
+    width:100%;
+    border-radius:10px;
+}
+
+.cards p{
+    color:white;
+    font-size:20px;
+    margin-top:15px;
+}
+
+/* animation */
+
+@keyframes scroll{
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-50%);
+    }
+}
+
+
+/* page 5  end */
+
+/* page 6  */
+#page6{
+    height: 100%;
+    width: 100%;
+}
+
+.contact{
+padding:100px 10%;
+background:#0f172a;
+color:white;
+}
+
+.contact h2{
+text-align:center;
+font-size:40px;
+margin-bottom:60px;
+color:#38bdf8;
+text-shadow:0 0 10px #38bdf8;
+}
+
+.contact-container{
+display:flex;
+justify-content:space-between;
+gap:60px;
+}
+
+.contact-left{
+width:40%;
+}
+
+.contact-left h3{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.contact-left p{
+color:#cbd5e1;
+line-height:1.6;
+}
+
+.contact-right{
+width:50%;
+}
+
+.contact-right form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-right input,
+.contact-right textarea{
+padding:12px;
+border:1px solid #334155;
+background:transparent;
+color:white;
+border-radius:6px;
+outline:none;
+}
+
+.contact-right input:focus,
+.contact-right textarea:focus{
+border-color:#38bdf8;
+box-shadow:0 0 10px #38bdf8;
+}
+
+.contact-right button{
+margin-top:10px;
+padding:14px;
+border:none;
+border-radius:8px;
+font-size:16px;
+color:white;
+cursor:pointer;
+background:linear-gradient(90deg,#38bdf8,#6366f1);
+transition:0.3s;
+}
+
+.contact-right button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #38bdf8;
+}
+
+
+/* page 6  end */
+
+
+.btn{
+background:#38bdf8;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+.bar{
+background:#1e293b;
+height:10px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.bar span{
+display:block;
+height:10px;
+background:#38bdf8;
+border-radius:10px;
+}
+
+.project-grid{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:250px;
+}
+
+/* form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#38bdf8;
+border:none;
+color:white;
+} */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+
+
+
+
+
+/* keyfrems */
+
+@keyframes slideInLR{
+0%{
+transform: translateX(-200px);
+opacity:0;
+}
+100%{
+transform: translateX(0);
+opacity:1;
+}
+}
+
+@keyframes slideInRL{
+0%{
+transform: translateX(200px);
+opacity:0;
+}
+100%{
+transform: translateX(0);
+opacity:1;
+}
+}
+
+@keyframes slideTop-Down{
+0%{
+transform: translateY(-300px);
+opacity: 0;
+}
+
+100%{
+transform: translateY(0);
+opacity: 1;
+}
+}
+
+@keyframes slideDown-Top{
+0%{
+transform: translateY(300px);
+opacity: 0;
+}
+
+100%{
+transform: translateY(0);
+opacity: 1;
+}
+}
+
+.scroll-left{
+opacity:0;
+transform: translateX(-150px);
+transition: all 1s ease;
+}
+
+.scroll-right{
+opacity:0;
+transform: translateX(150px);
+transition: all 1s ease;
+}
+
+.scroll-show{
+opacity:1;
+transform: translateX(0);
+}
+
+
+/* footer */
+
+.social a {
+    color: white; 
+    text-decoration: none;
+    font-size: 24px; /* Icons ka size bada karne ke liye */
+    margin: 0 15px;  /* Icons ke beech mein space ke liye */
+    transition: 0.3s ease;
+}
+
+.social a:hover {
+    color: #38bdf8; /* Hover karne par light blue color aayega */
+    transform: scale(1.2); /* Hover karne par thoda bada hoga */
+}
+
+/* footer end */
+
+
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES (Max Width: 768px)
+   ========================================= */
+@media (max-width: 768px) {
+    /* 1. Remove fixed heights so content can flow naturally */
+    html, body, #main, #page1, #page2, #page3, #page4, #page5, #page6 {
+        height: auto;
+    }
+
+    /* 2. Fix Header & Navigation */
+    #header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+    .logo-name {
+        margin-left: 0; /* Remove 130px margin */
+    }
+    .navigation-menu {
+        margin-right: 0; /* Remove 130px margin */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .navigation-menu a {
+        margin-left: 0;
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+
+    /* 3. Fix About Section (Stack image and text) */
+    #about {
+        flex-direction: column-reverse; /* Puts image on top of text */
+        align-items: center;
+    }
+    .about-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 40px 20px;
+        text-align: center;
+        margin-top: 0;
+    }
+    .about-content h1 {
+        font-size: 40px; /* Make text smaller for mobile */
+    }
+    .about-image {
+        width: 100%;
+        margin-right: 0;
+        margin-top: 40px;
+    }
+    .about-image img {
+        margin-top: 0;
+        height: 250px;
+        width: 250px;
+    }
+
+    /* 4. Fix Timelines, Projects & Skills Margins */
+    .timeline, #page4 {
+        margin-left: 20px; /* Remove 130px margin */
+        margin-right: 20px;
+        padding: 40px 10px;
+    }
+    
+    /* 5. Fix Slider Certificates for small screens */
+    .cards {
+        width: 280px; /* Smaller width so it doesn't cause horizontal scroll */
+        margin: 10px;
+    }
+
+    /* 6. Fix Contact Section */
+    .contact {
+        padding: 50px 20px;
+    }
+    .contact-container {
+        flex-direction: column; /* Stack contact text and form */
+        gap: 40px;
+    }
+    .contact-left, .contact-right {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Center the skills bars text if you want */
+    #skills {
+        text-align: left;
+    }
+}

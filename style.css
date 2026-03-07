@@ -283,8 +283,14 @@ transform:translateY(-10px);
 .cards img{
     width:100%;
     border-radius:10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
 }
 
+.cards img:hover {
+    transform: scale(1.05); /* Mouse aane par image halki si badi hogi */
+
+}
 .cards p{
     color:white;
     font-size:20px;
@@ -462,6 +468,50 @@ background:#020617;
 }
 
 
+
+/* --- Popup Modal Styles --- */
+.popup-modal {
+    display: none; /* Starting mein chhupa rahega */
+    position: fixed; 
+    z-index: 9999; /* Sabse upar dikhane ke liye */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0, 0, 0, 0.8); /* Black transparent background */
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px aqua; /* Aqua glow effect */
+    animation: zoomIn 0.3s ease; /* Smooth opening animation */
+}
+
+/* Close (X) Button */
+.close-popup {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-popup:hover {
+    color: aqua;
+}
+
+/* Zoom Animation */
+@keyframes zoomIn {
+    from {transform: scale(0.5)} 
+    to {transform: scale(1)}
+}
 
 
 
